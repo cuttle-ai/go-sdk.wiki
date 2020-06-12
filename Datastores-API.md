@@ -6,3 +6,5 @@ The supported APIs are
 * List Datastores
 * Get Datastore
 * Create Datastore
+
+Documentation is available at https://pkg.go.dev/github.com/cuttle-ai/go-sdk@v0.0.0-20200501145831-2118c996e71c/services/datastores?tab=doc#pkg-overview
